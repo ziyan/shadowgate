@@ -61,7 +61,7 @@ becomes slow, blocked, or dead is abandoned in favour of the other.
 
 ### From source
 
-Requires Go 1.25 or newer.
+Requires Go 1.26 or newer.
 
 ```bash
 git clone https://github.com/ziyan/shadowgate.git
