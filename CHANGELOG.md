@@ -7,6 +7,12 @@ repository tags.
 
 ## Unreleased
 
+### Fixed
+
+- `go install github.com/ziyan/shadowgate/cmd/shadowgate@latest` produces a
+  binary named `shadowgate`. The main package moved from `command/` to
+  `cmd/shadowgate/`.
+
 ## [0.1.4] - 2026-07-21
 
 ### Added

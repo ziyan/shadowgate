@@ -120,7 +120,7 @@ go func() {
 ## Project structure
 
 ```
-command/              # main entrypoint
+cmd/shadowgate/       # main entrypoint
 internal/
   cli/                # urfave/cli command wiring
   client/             # adaptive multipath client (tcp + udp links, probing)

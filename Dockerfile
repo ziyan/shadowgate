@@ -10,7 +10,7 @@ COPY . .
 
 RUN CGO_ENABLED=0 go build -mod=vendor \
 	-ldflags "-s -w -X github.com/ziyan/shadowgate/internal/version.version=${VERSION} -X github.com/ziyan/shadowgate/internal/version.commit=${COMMIT}" \
-	-o /out/shadowgate ./command/
+	-o /out/shadowgate ./cmd/shadowgate/
 
 FROM alpine:3.20
 
