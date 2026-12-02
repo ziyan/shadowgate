@@ -12,6 +12,8 @@ repository tags.
 - `go install github.com/ziyan/shadowgate/cmd/shadowgate@latest` produces a
   binary named `shadowgate`. The main package moved from `command/` to
   `cmd/shadowgate/`.
+- `docker build` works again. The Dockerfile built with Go 1.25, which is older
+  than the Go version `go.mod` requires.
 
 ## [0.1.4] - 2026-07-21
 
