@@ -7,6 +7,14 @@ repository tags.
 
 ## Unreleased
 
+### Fixed
+
+- `go install github.com/ziyan/shadowgate/cmd/shadowgate` produces a binary
+  named `shadowgate`. The main package moved from `command/` to
+  `cmd/shadowgate/`, and `go install` named the binary `command` before.
+- `docker build` works again. The Dockerfile built with Go 1.25, which is older
+  than the Go version `go.mod` requires.
+
 ## [0.1.4] - 2026-07-21
 
 ### Added

@@ -42,7 +42,7 @@ jobs:
 
           go build -mod=vendor \
             -ldflags "-s -w -X github.com/ziyan/shadowgate/internal/version.version=${VERSION} -X github.com/ziyan/shadowgate/internal/version.commit=${COMMIT}" \
-            -o "dist/shadowgate" ./command/
+            -o "dist/shadowgate" ./cmd/shadowgate/
 
       - name: Package
         id: package

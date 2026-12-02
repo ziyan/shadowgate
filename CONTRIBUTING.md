@@ -11,7 +11,7 @@ make test
 
 ### Requirements
 
-- Go 1.25+
+- Go 1.26+
 - golangci-lint
 - goimports (for `make format`)
 - mulint (optional; internal naming linter — `make lint` skips it when absent)
@@ -120,7 +120,7 @@ go func() {
 ## Project structure
 
 ```
-command/              # main entrypoint
+cmd/shadowgate/       # main entrypoint
 internal/
   cli/                # urfave/cli command wiring
   client/             # adaptive multipath client (tcp + udp links, probing)
