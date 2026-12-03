@@ -71,7 +71,7 @@ jobs:
           VERSION=$(git describe --tags 2>/dev/null || echo 0.1.0)
           COMMIT=$(git describe --match=NeVeRmAtCh --always --abbrev=40 --dirty)
           LDFLAGS="-s -w -X github.com/ziyan/shadowgate/internal/version.version=${VERSION} -X github.com/ziyan/shadowgate/internal/version.commit=${COMMIT}"
-          go build -mod=vendor -ldflags "${LDFLAGS}" -o shadowgate-linux-${{ matrix.goarch }} ./command/
+          go build -mod=vendor -ldflags "${LDFLAGS}" -o shadowgate-linux-${{ matrix.goarch }} ./cmd/shadowgate/
 
       - name: Upload binary
         uses: actions/upload-artifact@v7
