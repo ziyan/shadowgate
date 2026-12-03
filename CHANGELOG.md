@@ -7,6 +7,8 @@ repository tags.
 
 ## Unreleased
 
+## [0.1.5] - 2026-12-02
+
 ### Fixed
 
 - `go install github.com/ziyan/shadowgate/cmd/shadowgate` produces a binary
@@ -14,6 +16,12 @@ repository tags.
   `cmd/shadowgate/`, and `go install` named the binary `command` before.
 - `docker build` works again. The Dockerfile built with Go 1.25, which is older
   than the Go version `go.mod` requires.
+
+### Security
+
+- Built with Go 1.26.11. Release binaries were built with Go 1.26.0, whose
+  standard library has a known vulnerability in package `net` that `govulncheck`
+  reported as reachable from shadowgate (GO-2026-4971).
 
 ## [0.1.4] - 2026-07-21
 
