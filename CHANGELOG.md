@@ -19,9 +19,9 @@ repository tags.
 
 ### Security
 
-- Built with Go 1.26.11. Release binaries were built with Go 1.26.0, whose
-  standard library has a known vulnerability in package `net` that `govulncheck`
-  reported as reachable from shadowgate (GO-2026-4971).
+- Built with Go 1.26.11. Release 0.1.4 was built with Go 1.25.0, whose standard
+  library has a known vulnerability in package `net` that `govulncheck` reports
+  as reachable from shadowgate (GO-2026-4971).
 
 ## [0.1.4] - 2026-07-21
 
