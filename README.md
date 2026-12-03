@@ -69,6 +69,14 @@ cd shadowgate
 make build      # produces ./shadowgate
 ```
 
+### With go install
+
+```bash
+go install github.com/ziyan/shadowgate/cmd/shadowgate@latest
+```
+
+This puts `shadowgate` in `$(go env GOPATH)/bin`. It runs on Linux only.
+
 ### With Docker
 
 ```bash

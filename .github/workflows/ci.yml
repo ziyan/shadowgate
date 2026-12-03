@@ -78,3 +78,17 @@ jobs:
         with:
           name: shadowgate-linux-${{ matrix.goarch }}
           path: shadowgate-linux-*
+
+  docker:
+    name: Docker image
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      # The Dockerfile names its own Go image, so no other job notices when
+      # go.mod asks for a newer Go than that image carries.
+      - name: Build image
+        run: docker build -t shadowgate .
+
+      - name: Run image
+        run: docker run --rm shadowgate --version
