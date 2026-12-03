@@ -1,6 +1,6 @@
 module github.com/ziyan/shadowgate
 
-go 1.26.0
+go 1.26.11
 
 require (
 	github.com/golang/snappy v1.0.0
